@@ -255,6 +255,15 @@ if arquivo_pdf:
             doc.save(output_stream)
             output_stream.seek(0)
 
+            #teste
+            st.write("Lat:", latitude_decimal, "Lon:", longitude_decimal)
+
+            if st.button("Gerar Memorial Word"):
+                try:
+                    ...
+                except Exception as e:
+                    st.exception(e)
+
             st.download_button(
                 label="Baixar Memorial",
                 data=output_stream,
