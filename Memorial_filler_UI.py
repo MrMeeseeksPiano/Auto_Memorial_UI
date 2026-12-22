@@ -211,15 +211,7 @@ if arquivo_pdf:
     pot_inv_unitario = pot_inv_total_watts / int(dicionario['Qtd_inv'])
     pot_mod_watts = dicionario['Pot_max_valor'] * 1000
 
-    #teste
-    st.write("Lat:", latitude_decimal, "Lon:", longitude_decimal)
     
-    if st.button("Gerar Memorial Word"):
-            try:
-                ...
-            except Exception as e:
-                st.exception(e)
-
     if st.button("Gerar Memorial Word"):
         try:
             # 1. Gera o gráfico nos bastidores (substitua pelas suas variáveis de tela)
@@ -272,4 +264,5 @@ if arquivo_pdf:
                 mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
             )
         except Exception as e:
-            st.error(f"Erro: {e}")
+            #st.error(f"Erro: {e}")
+            st.exception(e)
